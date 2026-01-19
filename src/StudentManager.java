@@ -342,7 +342,7 @@ public class StudentManager {
             return;
         }
 
-        System.out.print("أدخل اسم للبحث: ");
+        System.out.print("أدخل اسم للبحث : ");
         scanner.nextLine();  // تنظيف buffer
         String searchName = scanner.nextLine();
 
