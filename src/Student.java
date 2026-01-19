@@ -44,7 +44,7 @@ public class Student {
 
     // طريقة لعرض معلومات الطالب
     public void displayInfo() {
-        System.out.println("+------------+----------------------+---------------+--------+");
+        System.out.println("+-------------+----------------------+---------------+--------+");
         System.out.printf("| %-10s | %-20s | %-13s | %-6.2f |\n",
                 studentId, name, department, average);
     }

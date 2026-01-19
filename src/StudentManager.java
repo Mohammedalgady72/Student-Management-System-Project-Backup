@@ -356,7 +356,7 @@ public class StudentManager {
         startTime = System.nanoTime();
         linkedListSearch(searchName);
         endTime = System.nanoTime();
-        System.out.println("الوقت المستغرق: " + (endTime - startTime) + " نانوثانية");
+        System.out.println("الوقت المستغرق : " + (endTime - startTime) + " نانوثانية");
     }
 
     private void linearSearch(String name) {

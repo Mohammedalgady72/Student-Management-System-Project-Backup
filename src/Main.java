@@ -49,7 +49,7 @@ public class Main {
                     input.close();
                     return;
                 default:
-                    System.out.println("رقم غير صحيح! حاول مرة أخرى.");
+                    System.out.println("رقم غير صحيح! حاول مرة أخرى .");
             }
         }
     }
